@@ -189,7 +189,7 @@ CLIENT_ORIGIN=http://localhost:5173
 JWT_SECRET=your_secure_jwt_secret
 ADMIN_NAME=LabTrack Administrator
 ADMIN_EMAIL=admin@labtrack.com
-ADMIN_PASSWORD=your_secure_admin_password
+ADMIN_PASSWORD=Sneha@123
 ```
 
 Use your own secure values. Never commit the actual `.env` file.
